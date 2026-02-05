@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <!-- drawable/rectangle_1.xml -->
+    <vector
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:aapt="http://schemas.android.com/aapt"
+        android:width="386dp"
+        android:height="49dp"
+        android:viewportWidth="386"
+        android:viewportHeight="49"
+        >
+        <group>
+            <clip-path
+                android:pathData="M15 0H371C379.284 0 386 6.71573 386 15V34C386 42.2843 379.284 49 371 49H15C6.71573 49 0 42.2843 0 34V15C0 6.71573 6.71573 0 15 0Z"
+                />
+            <path
+                android:pathData="M0 0V49H386V0"
+                android:fillColor="#292929"
+                />
+        </group>
+    </vector>
+
+</selector>
